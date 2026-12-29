@@ -6,7 +6,7 @@
     <title>ÉPICA: La Guerra de Troya y la Odisea</title>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <style>
         :root {
             --bg-deep-sea: #050a15;
@@ -144,7 +144,7 @@
         h1 { font-size: 3rem; color: var(--gold-primary); text-align: center; margin-bottom: 0.5rem; text-shadow: 0 2px 10px rgba(212,175,55,0.3); }
         h2 { font-size: 2.2rem; color: var(--gold-light); border-bottom: 1px solid var(--glass-border); padding-bottom: 10px; margin-bottom: 20px; margin-top: 30px;}
         h3 { font-size: 1.5rem; color: var(--gold-primary); margin: 25px 0 15px 0; }
-        
+
         .theory-text {
             font-size: 1.15rem;
             line-height: 1.8;
@@ -152,9 +152,9 @@
             text-align: justify;
             margin-bottom: 1.5rem;
         }
-        
+
         .theory-text p { margin-bottom: 1.2rem; }
-        
+
         .greek-term {
             color: var(--gold-primary);
             font-style: italic;
@@ -229,7 +229,7 @@
             text-align: center;
         }
         .faction-drop.troy { border-color: var(--blood-red); background: rgba(138,3,3,0.05); }
-        
+
         .hero-drag {
             background: var(--bg-deep-sea);
             border: 1px solid var(--gold-primary);
@@ -243,7 +243,7 @@
             transition: transform 0.2s;
         }
         .hero-drag:active { cursor: grabbing; transform: scale(1.05); }
-        
+
         .heroes-pool {
             min-height: 100px;
             border: 1px solid #444;
@@ -344,6 +344,21 @@
         .hidden { display: none !important; }
         .text-center { text-align: center; }
     </style>
+    <style>
+        :is(a[href],button,input,textarea,select,summary,[tabindex],[role="button"]):focus-visible {
+            outline: 3px solid #0e7490 !important;
+            outline-offset: 3px;
+            box-shadow: 0 0 0 3px #fff !important;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -366,11 +381,11 @@
                 <i class="fa-solid fa-landmark-dome" style="font-size: 4rem; color: var(--gold-primary); margin-bottom: 20px;"></i>
                 <h1>Canta, oh Diosa...</h1>
                 <h3 style="color: var(--marble-white);">Módulo Didáctico de Griego I - La Epopeya Homérica</h3>
-                
+
                 <div class="theory-text" style="text-align: center; margin-top: 30px;">
                     <p>Bienvenido, mortal, a los albores de la civilización occidental. La literatura europea no comienza con titubeos, sino con dos obras maestras monumentales, atribuidas al legendario aedo ciego <strong>Homero</strong> (s. VIII a.C.): La Ilíada y La Odisea.</p>
                     <p>En este módulo oficial superarás cuatro pruebas diseñadas por los dioses. Leerás los mitos fundacionales, aprenderás terminología griega esencial y desentrañarás el <span class="greek-term">Mythos</span> (relato tradicional) frente al <span class="greek-term">Logos</span> (la razón).</p>
-                    
+
                     <div style="background: rgba(138,3,3,0.2); border-left: 4px solid var(--blood-red); padding: 15px; margin: 30px 0; text-align: left;">
                         <i class="fa-solid fa-triangle-exclamation" style="color: var(--blood-red);"></i> <strong>Aviso del Oráculo:</strong> La paciencia es una virtud heroica (<span class="greek-term">Areté</span>). Debes leer detalladamente la teoría de cada fase antes de enfrentarte a los retos. Tu <span class="greek-term">Kleos</span> (Gloria) final dependerá de ello. Tiempo estimado: 1.5 horas.
                     </div>
@@ -383,7 +398,7 @@
         <section id="screen-fase1" class="screen">
             <div class="glass-panel">
                 <h2>Fase I: Los Orígenes y la Manzana de la Discordia</h2>
-                
+
                 <div class="theory-text">
                     <p>La Guerra de Troya no comenzó con un ejército, sino con una boda. El rey Peleo y la ninfa marina Tetis (futuros padres de Aquiles) celebraron sus nupcias, invitando a todos los dioses... excepto a <strong>Eris</strong>, la diosa de la discordia. Enfurecida por el desprecio, Eris se presentó en el banquete y arrojó una manzana de oro con una inscripción en griego: <span class="greek-term">ΤΗΙ ΚΑΛΛΙΣΤΗΙ (tēi kallistēi)</span>, que significa "Para la más bella".</p>
                     <p>Inmediatamente, tres diosas reclamaron la manzana: <strong>Hera</strong> (esposa de Zeus), <strong>Atenea</strong> (diosa de la sabiduría y la guerra estratégica) y <strong>Afrodita</strong> (diosa del amor y la belleza). Zeus, sabiamente negándose a elegir, ordenó que el juicio lo realizara un mortal: <strong>Paris</strong> (también llamado Alejandro), un príncipe troyano que vivía como pastor en el monte Ida debido a una profecía que decía que destruiría su ciudad.</p>
@@ -400,12 +415,12 @@
                 <div class="game-section">
                     <h3>Reto de las Moiras: El Hilo del Destino</h3>
                     <p class="theory-text" style="font-size: 1rem;">La historia es una cadena inalterable de causas y efectos. Haz clic en los siguientes eventos en el <strong>orden cronológico exacto</strong> en el que ocurrieron según el mito que acabas de leer. (Valor: 200 Kleos).</p>
-                    
+
                     <div class="order-list" id="order-game-list">
                         <!-- Generado por JS -->
                     </div>
                 </div>
-                
+
                 <div class="text-center mt-2">
                     <button class="btn-epic hidden" id="btn-next-2" onclick="nextScreen('screen-fase2')">Navegar hacia Troya</button>
                 </div>
@@ -415,7 +430,7 @@
         <section id="screen-fase2" class="screen">
             <div class="glass-panel">
                 <h2>Fase II: La Ilíada y la Cólera de Aquiles</h2>
-                
+
                 <div class="theory-text">
                     <p>Contrario a la creencia popular, La Ilíada no narra los diez años de la Guerra de Troya, ni siquiera menciona el Caballo de Madera. Narra apenas 51 días en el décimo año de asedio. Su tema central se revela en su primera palabra en griego: <span class="greek-term">Μῆνιν (Mênin)</span>, que significa cólera, ira divina o funesta.</p>
                     <p>El poema canta "La cólera de Aquiles, hijo de Peleo". Esta cólera se desata cuando Agamenón (líder de los Aqueos/Griegos) es forzado a devolver a su esclava Criseida (hija de un sacerdote de Apolo) para detener una plaga. En compensación, Agamenón roba a Briseida, el botín de guerra de Aquiles. Aquiles, sintiendo que su honor ha sido ultrajado, se retira del combate junto con sus mirmidones.</p>
@@ -426,8 +441,8 @@
 
                 <div class="game-section">
                     <h3>Reto Estratégico: Las Facciones</h3>
-                    <p class="theory-text" style="font-size: 1rem;">Arrastra cada personaje o dios al bando al que apoyaron en la Guerra de Troya según los textos. (Valor: 20 Kleos por acierto).</p>
-                    
+                    <p class="theory-text" style="font-size: 1rem;">Arrastra cada personaje hasta su bando o selecciona primero el personaje y después el bando. También puedes usar Tab y Entrar. (Valor: 20 Kleos por acierto).</p>
+
                     <div class="heroes-pool" id="heroes-pool" ondrop="drop(event)" ondragover="allowDrop(event)">
                         <!-- Generado por JS -->
                     </div>
@@ -451,7 +466,7 @@
         <section id="screen-fase3" class="screen">
             <div class="glass-panel">
                 <h2>Fase III: El Ardid y las Cenizas de Ilión</h2>
-                
+
                 <div class="theory-text">
                     <p>Tras la muerte de Aquiles (alcanzado en el talón por una flecha de Paris guiada por Apolo), la guerra quedó estancada. La fuerza bruta había fracasado. Era el momento de la inteligencia astuta, concepto griego conocido como <span class="greek-term">Metis</span>, personificado por <strong>Odiseo (Ulises)</strong>, rey de Ítaca.</p>
                     <p>Odiseo ideó la construcción de un gigantesco caballo de madera, aparentemente una ofrenda a la diosa Atenea para tener un viaje de regreso seguro. Los griegos quemaron su campamento y fingieron zarpar, ocultándose tras la cercana isla de Ténedos, mientras los mejores guerreros se escondían en el vientre del caballo.</p>
@@ -463,7 +478,7 @@
                 <div class="game-section">
                     <h3>Quiz del Destino</h3>
                     <p class="theory-text" style="font-size: 1rem;">Responde a los interrogantes de las Moiras basándote en la historia que has leído. (Valor: 50 Kleos por acierto).</p>
-                    
+
                     <div id="quiz-container">
                         <h4 id="quiz-question" style="color: var(--gold-primary); margin-bottom: 20px; font-size:1.3rem;">Pregunta...</h4>
                         <div id="quiz-options">
@@ -481,7 +496,7 @@
         <section id="screen-fase4" class="screen">
             <div class="glass-panel">
                 <h2>Fase IV: La Odisea y el Nóstos</h2>
-                
+
                 <div class="theory-text">
                     <p>Si la Ilíada es el poema de la guerra, la Odisea es el poema del <span class="greek-term">Nóstos</span> (el viaje de regreso a la patria). Tras saquear Troya, los dioses enfurecieron con los griegos por sus sacrilegios, asegurando que casi ninguno tuviera un regreso fácil. El peor destino lo sufrió <strong>Odiseo</strong>, quien tardaría diez años más en regresar a su isla, Ítaca.</p>
                     <p>En la Odisea, el enemigo no son ejércitos, sino la naturaleza, los monstruos y los dioses (especialmente Poseidón, quien lo odia). En su ausencia, el palacio de Odiseo en Ítaca ha sido invadido por decenas de nobles (los pretendientes) que devoran su hacienda y presionan a su esposa, <strong>Penélope</strong>, para que se case con uno de ellos dándole por muerto. Ella utiliza la astucia tejiendo un sudario por el día y destejiéndolo por la noche para ganar tiempo, mientras su hijo Telémaco sale a buscar a su padre.</p>
@@ -503,7 +518,7 @@
                 <div class="game-section">
                     <h3>El Juicio de Atenea: Soluciones del Ingenio</h3>
                     <p class="theory-text" style="font-size: 1rem;">La <span class="greek-term">Metis</span> (astucia) es el arma de Odiseo. Asocia cada peligro con la solución que utilizó para superarlo. (Valor: 60 Kleos por acierto).</p>
-                    
+
                     <div class="trial-grid" id="trial-grid">
                         <!-- Generado por JS -->
                     </div>
@@ -520,7 +535,7 @@
                 <i class="fa-solid fa-crown" style="font-size: 6rem; color: var(--gold-primary); margin-bottom: 20px;"></i>
                 <h1 style="color: var(--gold-light);">El Parnaso te Aguarda</h1>
                 <h2 id="final-rank" style="color: var(--marble-white); margin-top: 10px;">Epíteto: ...</h2>
-                
+
                 <div class="theory-text" style="text-align: center; margin-top: 30px;">
                     <p>Has recorrido los caminos de bronce de la Ilíada y los mares oscuros de la Odisea. Has comprendido los cimientos de la mitología y la literatura griega, demostrando que posees el conocimiento necesario para superar el currículo de Griego I.</p>
                 </div>
@@ -571,33 +586,36 @@
             toast.style.backgroundColor = isSuccess ? 'var(--success)' : 'var(--blood-red)';
             toast.style.color = 'white';
             toast.style.bottom = '20px';
-            setTimeout(() => toast.style.bottom = '-100px', 2000);
+            clearTimeout(state.toastTimer);
+            state.toastTimer = setTimeout(() => toast.style.bottom = '-100px', 2000);
         }
 
         function nextScreen(screenId) {
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById(screenId).classList.add('active');
             window.scrollTo({ top: 0, behavior: 'smooth' });
-            
+
             if(screenId === 'screen-end') {
                 clearInterval(state.timerInterval);
                 document.getElementById('final-score').innerText = state.kleos;
                 document.getElementById('final-time').innerText = formatTime(state.timeElapsed);
-                
-                // Determinar Rango (Max approx 1100 Kleos)
+
+                // Determinar Rango (Máximo de 1000 Kleos)
                 let rank = "Habitante del Hades";
                 if(state.kleos > 400) rank = "Aqueo de Bronce";
                 if(state.kleos > 700) rank = "Héroe Domador de Caballos";
                 if(state.kleos > 900) rank = "Hijo de los Dioses (Semidiós)";
-                if(state.kleos >= 1080) rank = "Igual a Zeus en Inteligencia";
-                
+                if(state.kleos >= 1000) rank = "Igual a Zeus en Inteligencia";
+
                 document.getElementById('final-rank').innerText = `Epíteto: ${rank}`;
             }
         }
 
         function startGame() {
+            if (state.timerInterval) return;
+            const start = Date.now();
             state.timerInterval = setInterval(() => {
-                state.timeElapsed++;
+                state.timeElapsed = Math.floor((Date.now() - start) / 1000);
                 document.getElementById('timer').innerText = formatTime(state.timeElapsed);
             }, 1000);
             initOrderGame();
@@ -615,16 +633,17 @@
             { id: 4, text: "Paris viaja a Esparta y rapta a Helena." },
             { id: 5, text: "Agamenón invoca el Juramento de Tindáreo." }
         ];
-        
+
         let currentOrderIndex = 1;
 
         function initOrderGame() {
             const list = document.getElementById('order-game-list');
             let shuffled = [...timelineEvents].sort(() => Math.random() - 0.5);
-            
+
             shuffled.forEach(ev => {
                 let div = document.createElement('div');
                 div.className = 'order-item';
+                enableKeyboard(div);
                 div.innerHTML = `<div class="order-number">?</div> <div>${ev.text}</div>`;
                 div.onclick = () => tryOrder(div, ev.id);
                 list.appendChild(div);
@@ -632,19 +651,23 @@
         }
 
         function tryOrder(element, id) {
+            if (element.classList.contains('correct')) return;
             if(id === currentOrderIndex) {
+                element.removeAttribute('tabindex');
+                element.setAttribute('aria-disabled', 'true');
+                element.style.borderColor = '';
                 element.classList.add('correct');
                 element.querySelector('.order-number').innerText = currentOrderIndex;
                 currentOrderIndex++;
                 updateScore(40); // 5 items * 40 = 200 Kleos
                 showToast("¡Correcto! El hilo del destino se teje.");
-                
+
                 if(currentOrderIndex > timelineEvents.length) {
                     document.getElementById('btn-next-2').classList.remove('hidden');
                 }
             } else {
                 element.style.borderColor = 'var(--blood-red)';
-                setTimeout(() => element.style.borderColor = '#555', 500);
+                setTimeout(() => element.style.borderColor = '', 500);
                 updateScore(-10);
                 showToast("Cronología equivocada, mortal.", false);
             }
@@ -667,18 +690,48 @@
         let draggedHero = null;
         let heroesPlaced = 0;
 
+        function enableKeyboard(el) {
+            el.tabIndex = 0;
+            el.setAttribute('role', 'button');
+            el.addEventListener('keydown', e => {
+                if (e.target !== el || e.repeat || !['Enter', ' '].includes(e.key)) return;
+                e.preventDefault();
+                el.click();
+            });
+        }
+
+        function selectHero(hero) {
+            if (draggedHero) {
+                draggedHero.style.outline = '';
+                draggedHero.setAttribute('aria-pressed', 'false');
+            }
+            draggedHero = hero;
+            if (hero) {
+                hero.style.outline = '3px solid var(--gold-primary)';
+                hero.setAttribute('aria-pressed', 'true');
+            }
+        }
+
         function initDragGame() {
+            document.querySelectorAll('.faction-drop').forEach(target => {
+                enableKeyboard(target);
+                target.setAttribute('aria-label', 'Asignar a ' + target.dataset.faction);
+                target.onclick = drop;
+            });
             const pool = document.getElementById('heroes-pool');
             let shuffled = [...heroes].sort(() => Math.random() - 0.5);
             shuffled.forEach(h => {
                 let div = document.createElement('div');
                 div.className = 'hero-drag';
                 div.draggable = true;
+                enableKeyboard(div);
+                div.setAttribute('aria-pressed', 'false');
+                div.onclick = () => selectHero(draggedHero === div ? null : div);
                 div.innerText = h.name;
                 div.id = h.id;
                 div.dataset.faction = h.faction;
                 div.ondragstart = (e) => {
-                    draggedHero = div;
+                    selectHero(div);
                     e.dataTransfer.setData('text/plain', h.id);
                 };
                 pool.appendChild(div);
@@ -693,14 +746,21 @@
             if(!target || !draggedHero) return;
 
             if(draggedHero.dataset.faction === target.dataset.faction) {
-                target.appendChild(draggedHero);
+                const hero = draggedHero;
+                target.appendChild(hero);
+                hero.onclick = null;
+                hero.ondragstart = null;
+                hero.removeAttribute('role');
+                hero.removeAttribute('tabindex');
+                hero.style.outline = '';
+                hero.removeAttribute('aria-pressed');
                 draggedHero.draggable = false;
                 draggedHero.style.border = '1px solid var(--success)';
                 draggedHero.style.cursor = 'default';
                 updateScore(20); // 10 * 20 = 200 Kleos
                 heroesPlaced++;
                 draggedHero = null;
-                
+
                 if(heroesPlaced === heroes.length) {
                     document.getElementById('btn-next-3').classList.remove('hidden');
                 }
@@ -732,12 +792,12 @@
                 document.getElementById('btn-next-4').classList.remove('hidden');
                 return;
             }
-            
+
             const q = quizData[currentQuiz];
             document.getElementById('quiz-question').innerText = q.q;
             const optsDiv = document.getElementById('quiz-options');
             optsDiv.innerHTML = '';
-            
+
             q.opts.forEach((opt, idx) => {
                 let btn = document.createElement('button');
                 btn.className = 'quiz-opt';
@@ -781,32 +841,34 @@
                 let card = document.createElement('div');
                 card.className = 'trial-card';
                 card.innerHTML = `<h4>${trial.title}</h4>`;
-                
+
                 let select = document.createElement('select');
                 select.className = 'solution-select';
                 select.dataset.correct = trial.correct;
+                select.setAttribute('aria-label', trial.title);
                 select.id = 'select-' + trial.id;
-                
+
                 solutions.forEach(sol => {
                     let opt = document.createElement('option');
                     opt.value = sol.id;
                     opt.innerText = sol.text;
                     select.appendChild(opt);
                 });
-                
+
                 card.appendChild(select);
                 grid.appendChild(card);
             });
-            
+
             document.getElementById('btn-next-5').classList.remove('hidden');
         }
 
         function checkOdysseyAndFinish() {
             let allCorrect = true;
             let selects = document.querySelectorAll('.solution-select');
-            
+
             selects.forEach(sel => {
                 if(sel.value === 's0') {
+                    sel.style.borderColor = 'var(--blood-red)';
                     allCorrect = false;
                 } else if(sel.value === sel.dataset.correct) {
                     sel.style.borderColor = 'var(--success)';
@@ -816,7 +878,9 @@
                 }
             });
 
+            if (state.finished) return;
             if(allCorrect) {
+                state.finished = true;
                 updateScore(300); // 300 Kleos por superar la Odisea completa a la primera (o tras intentos penalizados)
                 nextScreen('screen-end');
             } else {
